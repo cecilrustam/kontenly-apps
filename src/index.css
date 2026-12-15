@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-kuning: #FFE17C;
+  --color-kuning-muda: #FFF0BD;
+  --color-hitam: #0F0F0F;
+  --color-gelap: #171E19;
+  --color-sage: #B7C6C2;
+  --color-abu-muda: #E9EEEC;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    color: #0F0F0F;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+.kontenly-card {
+  border: 2px solid #0F0F0F;
+  border-radius: 16px;
+}
+
+.kontenly-btn-primary {
+  background-color: #FFE17C;
+  color: #0F0F0F;
+  border: 2px solid #0F0F0F;
+  border-radius: 14px;
+  box-shadow: 0 3px 0 #0F0F0F;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.kontenly-btn-primary:hover:not(:disabled) {
+  background-color: #FFE794;
+}
+
+.kontenly-btn-primary:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #0F0F0F;
+}
+
+.kontenly-btn-secondary {
+  background-color: #FFFFFF;
+  color: #0F0F0F;
+  border: 2px solid #0F0F0F;
+  border-radius: 12px;
+  transition: background-color 140ms ease, transform 140ms ease;
+}
+
+.kontenly-btn-secondary:hover:not(:disabled) {
+  background-color: #FFF0BD;
+}
+
+.kontenly-input {
+  width: 100%;
+  background-color: #FFFFFF;
+  color: #0F0F0F;
+  border: 2px solid #0F0F0F;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  outline: none;
+  transition: box-shadow 140ms ease, background-color 140ms ease;
+}
+
+.kontenly-input:focus {
+  box-shadow: 0 3px 0 #0F0F0F;
+  background-color: #FFFDF7;
+}
